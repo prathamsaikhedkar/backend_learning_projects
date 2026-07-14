@@ -1,0 +1,61 @@
+{"level":"error","timestamp":"14-Jul-2026 14:06:50","message":"incorrect schema recieved for Task","data":{"title":"whattt","description":69}}
+{"level":"info","timestamp":"14-Jul-2026 14:07:31","message":"all tasks fetched and returned","data":{"0":{"_id":"6a55e8909ccc917c5e8f2097","title":"whattt","description":"","status":"due","priority":"medium","createdAt":"2026-07-14T07:43:12.702Z","updatedAt":"2026-07-14T07:43:12.702Z","__v":0},"1":{"_id":"6a54ffb763023897bf7d8b10","title":"doodoo","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:43.715Z","updatedAt":"2026-07-13T15:09:43.715Z","__v":0},"2":{"_id":"6a54ffae63023897bf7d8b0f","title":"shit","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:34.405Z","updatedAt":"2026-07-13T15:09:34.405Z","__v":0},"3":{"_id":"6a54ff9a63023897bf7d8b0e","title":"poop","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:14.789Z","updatedAt":"2026-07-13T15:09:14.789Z","__v":0},"4":{"_id":"6a54ff8263023897bf7d8b0d","title":"fart","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:08:50.930Z","updatedAt":"2026-07-13T15:08:50.930Z","__v":0}}}
+{
+  '0': {
+    _id: new ObjectId('6a55e8909ccc917c5e8f2097'),
+    title: 'whattt',
+    description: '',
+    status: 'due',
+    priority: 'medium',
+    createdAt: 2026-07-14T07:43:12.702Z,
+    updatedAt: 2026-07-14T07:43:12.702Z,
+    __v: 0
+  },
+  '1': {
+    _id: new ObjectId('6a54ffb763023897bf7d8b10'),
+    title: 'doodoo',
+    description: '',
+    status: 'due',
+    priority: 'medium',
+    createdAt: 2026-07-13T15:09:43.715Z,
+    updatedAt: 2026-07-13T15:09:43.715Z,
+    __v: 0
+  },
+  '2': {
+    _id: new ObjectId('6a54ffae63023897bf7d8b0f'),
+    title: 'shit',
+    description: '',
+    status: 'due',
+    priority: 'medium',
+    createdAt: 2026-07-13T15:09:34.405Z,
+    updatedAt: 2026-07-13T15:09:34.405Z,
+    __v: 0
+  },
+  '3': {
+    _id: new ObjectId('6a54ff9a63023897bf7d8b0e'),
+    title: 'poop',
+    description: '',
+    status: 'due',
+    priority: 'medium',
+    createdAt: 2026-07-13T15:09:14.789Z,
+    updatedAt: 2026-07-13T15:09:14.789Z,
+    __v: 0
+  },
+  '4': {
+    _id: new ObjectId('6a54ff8263023897bf7d8b0d'),
+    title: 'fart',
+    description: '',
+    status: 'due',
+    priority: 'medium',
+    createdAt: 2026-07-13T15:08:50.930Z,
+    updatedAt: 2026-07-13T15:08:50.930Z,
+    __v: 0
+  },
+  level: 'info',
+  message: 'all tasks fetched and returned',
+  timestamp: '14-Jul-2026 14:09:59'
+}
+{"level":"info","timestamp":"14-Jul-2026 14:13:19","message":"all tasks fetched and returned","data":{"0":{"_id":"6a55e8909ccc917c5e8f2097","title":"whattt","description":"","status":"due","priority":"medium","createdAt":"2026-07-14T07:43:12.702Z","updatedAt":"2026-07-14T07:43:12.702Z","__v":0},"1":{"_id":"6a54ffb763023897bf7d8b10","title":"doodoo","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:43.715Z","updatedAt":"2026-07-13T15:09:43.715Z","__v":0},"2":{"_id":"6a54ffae63023897bf7d8b0f","title":"shit","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:34.405Z","updatedAt":"2026-07-13T15:09:34.405Z","__v":0},"3":{"_id":"6a54ff9a63023897bf7d8b0e","title":"poop","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:14.789Z","updatedAt":"2026-07-13T15:09:14.789Z","__v":0},"4":{"_id":"6a54ff8263023897bf7d8b0d","title":"fart","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:08:50.930Z","updatedAt":"2026-07-13T15:08:50.930Z","__v":0}}}
+{"level":"error","timestamp":"14-Jul-2026 14:13:35","message":"incorrect schema recieved for Task","data":{"title":"whattt","description":69}}
+{"level":"info","timestamp":"14-Jul-2026 14:35:25","message":"all tasks fetched and returned","data":{"0":{"_id":"6a55e8909ccc917c5e8f2097","title":"whattt","description":"","status":"due","priority":"medium","createdAt":"2026-07-14T07:43:12.702Z","updatedAt":"2026-07-14T07:43:12.702Z","__v":0},"1":{"_id":"6a54ffb763023897bf7d8b10","title":"doodoo","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:43.715Z","updatedAt":"2026-07-13T15:09:43.715Z","__v":0},"2":{"_id":"6a54ffae63023897bf7d8b0f","title":"shit","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:34.405Z","updatedAt":"2026-07-13T15:09:34.405Z","__v":0},"3":{"_id":"6a54ff9a63023897bf7d8b0e","title":"poop","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:14.789Z","updatedAt":"2026-07-13T15:09:14.789Z","__v":0},"4":{"_id":"6a54ff8263023897bf7d8b0d","title":"fart","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:08:50.930Z","updatedAt":"2026-07-13T15:08:50.930Z","__v":0}}}
+{"level":"info","timestamp":"14-Jul-2026 14:36:11","message":"all tasks fetched and returned","data":{"0":{"_id":"6a55e8909ccc917c5e8f2097","title":"whattt","description":"","status":"due","priority":"medium","createdAt":"2026-07-14T07:43:12.702Z","updatedAt":"2026-07-14T07:43:12.702Z","__v":0},"1":{"_id":"6a54ffb763023897bf7d8b10","title":"doodoo","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:43.715Z","updatedAt":"2026-07-13T15:09:43.715Z","__v":0},"2":{"_id":"6a54ffae63023897bf7d8b0f","title":"shit","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:34.405Z","updatedAt":"2026-07-13T15:09:34.405Z","__v":0},"3":{"_id":"6a54ff9a63023897bf7d8b0e","title":"poop","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:09:14.789Z","updatedAt":"2026-07-13T15:09:14.789Z","__v":0},"4":{"_id":"6a54ff8263023897bf7d8b0d","title":"fart","description":"","status":"due","priority":"medium","createdAt":"2026-07-13T15:08:50.930Z","updatedAt":"2026-07-13T15:08:50.930Z","__v":0}}}

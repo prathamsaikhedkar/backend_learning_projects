@@ -1,0 +1,25 @@
+{
+  "name": "01_tasks_crud_api",
+  "version": "1.0.0",
+  "description": "basic crud api",
+  "license": "ISC",
+  "author": "Pratham",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test",
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.3.0",
+    "mongoose": "^9.7.3",
+    "morgan": "^1.11.0",
+    "winston": "^3.19.0",
+    "zod": "^4.4.3"
+  }
+}
