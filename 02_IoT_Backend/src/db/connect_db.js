@@ -5,7 +5,7 @@ import dotenv from "dotenv";
 dotenv.config({ path: "./.env" });
 
 import mongoose from "mongoose";
-const uri = `mongodb+srv://${process.env.MONGODB_USER}:${process.env.MONGODB_PASSWORD}@cluster0.z5vtrwx.mongodb.net/tasksApi?retryWrites=true&w=majority`;
+const uri = `mongodb+srv://${process.env.MONGODB_USER}:${process.env.MONGODB_PASSWORD}@cluster0.z5vtrwx.mongodb.net/iotbackend?retryWrites=true&w=majority`;
 // console.log(uri);
 
 const clientOptions = { serverApi: { version: '1', strict: true, deprecationErrors: true } };
